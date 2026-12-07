@@ -66,5 +66,5 @@ public sealed class Hossein : ISeniorBackendEngineer
 ## GitHub stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=zenmaxe&show_icons=true&locale=en" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=ZenMaxe" alt="GitHub streak stats" />
 </p>
