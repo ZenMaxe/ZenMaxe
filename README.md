@@ -1,48 +1,70 @@
 <h1 align="center">Hi 👋, I'm Hossein Sanjabian</h1>
-<h3 align="center">A Dotnet developer from Iran</h3>
+<h3 align="center">Senior Backend Engineer · Distributed & Event-Driven Systems · .NET / Go / Python</h3>
 
-- 🔭 I’m currently working on **Company Projects**
-
-- 🌱 I’m currently learning **Blazor**
-
-- 📝 I regularly write articles on [[LinkedIn](https://linkedin.com/in/sanjabian-hossein)]
-
-- 💬 Ask me about **c#, asp.net, xml**
-
-- 📫 How to reach me **sanjabian.ho@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/zenmaxe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="zenmaxe" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sanjabian-hossein" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sanjabian-hossein" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/sanjabian-hossein"><img src="https://img.shields.io/badge/LinkedIn-sanjabian--hossein-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sanjabian.ho@gmail.com"><img src="https://img.shields.io/badge/Email-sanjabian.ho%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/zenmaxe"><img src="https://img.shields.io/badge/X-@zenmaxe-000000?logo=x&logoColor=white" alt="X" /></a>
+  <img src="https://img.shields.io/badge/Location-Tehran%2C%20Iran-555555" alt="Location" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"><a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+## About me
 
-## Code Biography 
+Senior Backend Engineer / Lead with ~5 years of experience designing and scaling distributed, event-driven systems — primarily in **.NET**, with hands-on **Go** and **Python**.
+
+- 🛒 **Senior Software Engineer @ [Okala](https://okala.com)** — retail pricing & merchandising services at high volume
+- 🏗️ **Software Architecture Consultant @ [Portal.ir](https://portal.ir)** — legacy modernization, service boundaries, technical roadmap
+- 🧭 **Former Tech Lead @ [Axeto](https://axeto.app)** — led *Mirror*, a greenfield IoT platform (8 engineers, 11 modules, ~1,000 req/s)
+- 🔧 Building **Dextrox** — a no-code workflow engine for bot flows with rule-based triggers and scoped session memory
+- 💬 Ask me about **DDD, CQRS, Outbox/Saga, concurrency, caching, and observability**
+
+## Highlights
+
+- ⚡ Cut redundant pricing processing by **~75%**, reducing DB load and contention in high-volume batch workflows
+- 🚀 Reduced store-group eligibility **p95 latency from ~300 ms to ~59 ms**
+- 📈 Designed merchandising carousel backend serving **~280 req/s** with **p99 < 500 ms** (Redis + Elasticsearch)
+- 🔒 Fixed stale-data pricing decisions with read-after-write routing to primary, and reduced deadlocks under concurrent load
+- 🧩 Architected an **event-driven modular monolith** (11 DDD modules, CQRS, Inbox/Outbox + Saga orchestration)
+- 🔑 Upgraded a legacy Identity Provider to **OAuth 2.0 / OIDC**; added leaky-bucket rate limiting
+- 📊 Built observability with Prometheus/Grafana, tracing, and centralized logging — **zero incidents** during high-traffic campaigns
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | C#, Go, Python, Java |
+| **Frameworks** | ASP.NET Core, gRPC, FastAPI |
+| **Databases** | SQL Server, PostgreSQL, MongoDB, Redis, Elasticsearch |
+| **Messaging & Streaming** | Kafka, RabbitMQ, Apache Flink |
+| **Architecture** | DDD, CQRS, Saga, Outbox, Modular Monolith, Microservices |
+| **Observability** | Prometheus, Grafana, EFK |
+| **Infra** | Docker, Kubernetes, ArgoCD, Rancher, CI/CD |
+| **AI** | Spec-driven & AI-assisted development |
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,python,java,postgres,redis,mongodb,elasticsearch,kafka,rabbitmq,docker,kubernetes,prometheus,grafana,linux,git&perline=9" alt="Tech stack icons" />
+</p>
+
+## Code biography
+
 ```csharp
-using Humanity;
-using Planets.Earth;
-using Country.Iran;
-
-public class Hossein : IDeveloper, IHuman
+public sealed class Hossein : ISeniorBackendEngineer
 {
-    public string Name
-    {
-        get => nameof(Hossein);
-    }
+    public string Name => "Hossein Sanjabian";
+    public string Location => "Tehran, Iran";
 
-    public string LastName
-    {
-        get => "Sanjabian";
-    }
+    public string[] Languages => ["C#", "Go", "Python", "Java"];
+    public string[] Architecture => ["DDD", "CQRS", "Saga", "Outbox", "Event-Driven"];
+    public string[] Messaging => ["Kafka", "RabbitMQ", "Flink"];
 
-    public int Age = 23;
-
-
-    public List<string> ProgrammingLanguages = new(){ "C#", "Python" };
-
+    public string CurrentFocus => "Scaling high-volume retail pricing systems";
+    public string SideProject => "Dextrox — no-code workflow engine";
+    public bool OpenToRemote => true;
 }
 ```
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=zenmaxe&show_icons=true&locale=en" alt="zenmaxe" /></p>
+
+## GitHub stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=zenmaxe&show_icons=true&locale=en" alt="GitHub stats" />
+</p>
